@@ -1,0 +1,8 @@
+# Raw downloads and generated artifacts.
+data/languages/km/raw/
+releases/pack-km/
+releases/*.zip
+
+__pycache__/
+*.pyc
+.pytest_cache/

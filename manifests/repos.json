@@ -1,0 +1,6 @@
+{
+  "tag": "km",
+  "dependencies": {
+    "Nexaloid": "../Nexaloid"
+  }
+}

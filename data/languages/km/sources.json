@@ -1,0 +1,27 @@
+{
+  "tag": "km",
+  "version": "0.1.0",
+  "sources": [
+    {
+      "id": "km-wikipedia",
+      "url": "https://km.wikipedia.org/",
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verdict": "ship",
+      "role": "encyclopedic prose; lexicon source",
+      "notes": "random article extracts; sha256 pins the retained evaluation text, fetch_corpus.py records the full download",
+      "status": "downloaded",
+      "sha256": "71780ab2d285b44be95190b1bec7fa78ec1775dc104a49fbfebb203adbc788f8"
+    },
+    {
+      "id": "khmercut-silver",
+      "url": "https://pypi.org/project/khmercut/",
+      "license": "apache-2.0",
+      "verdict": "eval",
+      "role": "silver segmentation labels; evaluation only, never shipped",
+      "status": "downloaded"
+    }
+  ],
+  "gold_dev_sha256": "e686c2ac0cd27c6b6c3af762d4f3d50f4ec136e70eb8043ef0439c7a6c99a60b",
+  "gold_sha256": "7f77bd1e2191055d1da0b4b3259643e581c1e38084eede228810ef248ce4ecb9"
+}
