@@ -16,7 +16,8 @@ General capability stays in `Nexaloid` (core, pack builder, quality gate) and
   silver reference: **boundary F1 0.765** vs the cluster baseline **0.112**
   (error reduction 0.736), merge ratio 0.005.
 - **Not released.** A silver reference is not a human gold standard; the pack is a
-  pilot until someone reviews the segmentation or a human treebank exists.
+  pilot until someone reviews the segmentation or a human treebank exists. The pilot
+  snapshot is tagged `pilot-v0.1.0`.
 
 ## Build and verify
 
