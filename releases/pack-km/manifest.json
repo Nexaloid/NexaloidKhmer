@@ -1,0 +1,30 @@
+{
+  "schema": "nexaloid.language_pack.manifest.v1",
+  "tag": "km",
+  "version": "0.1.0",
+  "pack": {
+    "tag": "km",
+    "version": "0.1.0",
+    "dict": "lexicon.nxdict",
+    "dict_sha256": "5638fdfdefb4e6991a4c7cb8dfc9ead88d4a9d936f8bf91c1ad8ae280700abc1"
+  },
+  "lexicon": {
+    "path": "data/languages/km/derived/km_lexicon.tsv",
+    "entries": 2853,
+    "sha256": "e8b043c7b47dbfe4e848d1d1dff13108ecbdf128015d94980d6e33050f6597b4"
+  },
+  "gold": {
+    "dev": {
+      "path": "data/languages/km/gold/dev.jsonl",
+      "sha256": "e686c2ac0cd27c6b6c3af762d4f3d50f4ec136e70eb8043ef0439c7a6c99a60b"
+    },
+    "test": {
+      "path": "data/languages/km/gold/test.jsonl",
+      "sha256": "7f77bd1e2191055d1da0b4b3259643e581c1e38084eede228810ef248ce4ecb9"
+    }
+  },
+  "licenses": [
+    "km-wikipedia: CC BY-SA 4.0, attribution + share-alike, lexicon and pack source",
+    "khmercut-silver: Apache-2.0, evaluation labels only, not shipped"
+  ]
+}

@@ -1,6 +1,9 @@
 # Raw downloads and generated artifacts.
 data/languages/km/raw/
-releases/pack-km/
+
+# Generated pack artifacts: rebuildable, SHA recorded in releases/pack-km/manifest.json
+releases/pack-km/lexicon.nxdict
+releases/pack-km/pack.json
 releases/*.zip
 
 __pycache__/
